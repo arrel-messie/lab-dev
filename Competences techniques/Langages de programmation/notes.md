@@ -3,7 +3,7 @@
 ## Description détaillée
 - Expertise approfondie
 - Expérience pratique
-- Projets réalisés
+- Projets réalisés. jhhgijghf
 
 ## Compétences spécifiques
 - Conception et architecture
