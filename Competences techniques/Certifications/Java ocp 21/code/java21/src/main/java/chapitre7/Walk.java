@@ -1,4 +1,4 @@
 package chapitre7;
 
-public interface Walk {
+public interface Walk extends Run{
 }

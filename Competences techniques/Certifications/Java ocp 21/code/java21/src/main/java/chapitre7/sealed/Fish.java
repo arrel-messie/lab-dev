@@ -1,4 +1,4 @@
 package chapitre7.sealed;
 
-public class Fish {
+public abstract sealed class Fish permits Trout, Brout {
 }

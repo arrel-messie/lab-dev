@@ -1,4 +1,4 @@
 package aquarium.jelly;
 
-public class water {
+public class Water {
 }

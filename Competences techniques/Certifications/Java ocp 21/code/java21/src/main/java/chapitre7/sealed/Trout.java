@@ -1,4 +1,4 @@
 package chapitre7.sealed;
 
-public class Trout {
+public final class Trout extends Fish {
 }

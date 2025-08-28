@@ -1,4 +1,5 @@
 package chapitre7;
 
-public class Animal {
+public class Animal implements Walk{
+
 }

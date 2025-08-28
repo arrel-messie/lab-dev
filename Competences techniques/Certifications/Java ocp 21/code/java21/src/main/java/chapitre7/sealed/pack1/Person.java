@@ -1,4 +1,4 @@
-package chapitre7.sealed.pack2;
+package chapitre7.sealed.pack1;
 
-public class Person {
+public  final     class Person {
 }

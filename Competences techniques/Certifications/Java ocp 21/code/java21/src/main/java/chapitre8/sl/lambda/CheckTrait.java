@@ -1,4 +1,4 @@
-package chapitre8.sl;
+package chapitre8.sl.lambda;
 
 public interface CheckTrait {
 

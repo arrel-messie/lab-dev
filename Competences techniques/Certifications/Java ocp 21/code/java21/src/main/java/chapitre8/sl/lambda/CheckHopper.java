@@ -1,8 +1,8 @@
-package chapitre8.sl;
+package chapitre8.sl.lambda;
 
 public class CheckHopper implements CheckTrait {
-//    @Override
-//    public boolean test(Animal animal) {
-//            return animal.canHop();
-//    }
+    @Override
+    public boolean test(Animal animal) {
+            return animal.canHop();
+    }
 }
